@@ -1,6 +1,5 @@
 
-const API_BASE_URL = "https://knowflow-ai-9exa.onrender.com/api/v1";
-
+const API_BASE_URL = "https://knowflow-ai-1.onrender.com/api/v1";
 export interface Document {
   id: number;
   filename: string;
